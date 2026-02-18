@@ -1,0 +1,31 @@
+[project]
+name = "appy1"
+version = "0.0.1"
+description = "Apple 1 emulator written in Python"
+license = "MIT"
+license-files = [
+	      "*LICENSE",
+	      ]
+authors = [
+    {name = "Manju Srinivasa",email = "manjevas@outlook.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+keywords = ["Apple1", "Emulator", "MOS6502"]
+
+[project.urls]
+homepage = ""
+repository = "https://github.com/mcsrinivasa/appy1"
+documentation = ""
+
+[tool.poetry]
+packages = [{include = "appy1", from = "src"}]
+
+[tool.poetry.scripts]
+appy1 = "appy1.console:run"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
